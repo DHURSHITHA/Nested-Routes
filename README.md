@@ -4,7 +4,7 @@ A modern React dashboard application with a fixed sidebar, nested routing, and M
 
 ---
 
-## 🚀 Features
+## Features
 
 - Fixed sidebar navigation
 - Nested routing using React Router
@@ -15,7 +15,7 @@ A modern React dashboard application with a fixed sidebar, nested routing, and M
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **React**
 - **React Router DOM**
@@ -27,7 +27,7 @@ A modern React dashboard application with a fixed sidebar, nested routing, and M
 
 ---
 
-## 🧭 Routing Overview
+## Routing Overview
 
 - `/` → Products
 - `/orders` → Orders
@@ -39,7 +39,7 @@ All routes are rendered inside a common layout using `<Outlet />`.
 
 ---
 
-## 🖼️ UI Highlights
+## UI Highlights
 
 - **Products & Orders**: Displayed using MUI `ImageList`
 - **Profile**: Uses MUI `Skeleton` for loading UI
@@ -48,7 +48,7 @@ All routes are rendered inside a common layout using `<Outlet />`.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone the repository
 2. Install dependencies:
